@@ -1,6 +1,6 @@
 # Nanopore Event Analysis: G6P4/D11K Dataset
 
-This repository provides a reproducible analysis pipeline for single-channel nanopore blocking events using the **G6P4/D11K dataset**. The workflow consists of two Jupyter Notebooks:
+This repository provides a reproducible analysis pipeline for single-channel nanopore blocking events using the **G6P4D11K dataset**. The workflow consists of two Jupyter Notebooks:
 1. **`Figure+3+-+G6P4D11K(0903).ipynb`**: Processes raw electrophysiology data (`.abf` files) to detect blocking events and compute pore-blocking ratios.
 2. **`demo2_20260217.ipynb`**: Loads the processed results and generates key visualizations, including the blocking ratio distribution and its voltage dependence.
 
